@@ -1,0 +1,133 @@
+[gd_scene load_steps=11 format=3 uid="uid://baq6pcvf7qbk8"]
+
+[ext_resource type="Script" uid="uid://bv7sudgntet58" path="res://Scripts/main_menu.gd" id="1_16hvj"]
+[ext_resource type="Texture2D" uid="uid://dwy6yhdymh66o" path="res://assets/bg.png" id="1_28flt"]
+[ext_resource type="Texture2D" uid="uid://t3s3qaq1nhlp" path="res://assets/maskot.png" id="2_48xlc"]
+[ext_resource type="Texture2D" uid="uid://dce0ocq4jy4q0" path="res://assets/logo.png" id="3_1ehe0"]
+[ext_resource type="Texture2D" uid="uid://dbgtvww42snnq" path="res://assets/tombol mulai.png" id="4_ce3w2"]
+[ext_resource type="Texture2D" uid="uid://co0pcvnadvro0" path="res://assets/tombol petunjuk.png" id="5_opfnp"]
+[ext_resource type="Texture2D" uid="uid://di2umx2nv4yx7" path="res://assets/tombol keluar.png" id="6_cp0ys"]
+[ext_resource type="Texture2D" uid="uid://bo8y24jim2ax2" path="res://assets/ikon mulai.png" id="7_cp0ys"]
+[ext_resource type="Texture2D" uid="uid://ccgbwecq15vkw" path="res://assets/ikon petunjuk.png" id="7_trj04"]
+[ext_resource type="Texture2D" uid="uid://dq0kd8h53fekv" path="res://assets/ikon keluar.png" id="9_16hvj"]
+
+[node name="MainMenu" type="Node2D"]
+script = ExtResource("1_16hvj")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(674, 278)
+scale = Vector2(1.32, 0.9)
+texture = ExtResource("1_28flt")
+
+[node name="logo" type="TextureRect" parent="."]
+offset_left = 440.0
+offset_top = 50.0
+offset_right = 840.0
+offset_bottom = 200.0
+texture = ExtResource("3_1ehe0")
+expand_mode = 1
+stretch_mode = 3
+
+[node name="maskot" type="TextureRect" parent="."]
+offset_left = 30.0
+offset_top = 350.0
+offset_right = 230.0
+offset_bottom = 700.0
+texture = ExtResource("2_48xlc")
+expand_mode = 1
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BtnMulai" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 481.0
+offset_top = 187.0
+offset_right = 831.0
+offset_bottom = 537.0
+size_flags_horizontal = 6
+size_flags_vertical = 4
+texture_normal = ExtResource("4_ce3w2")
+
+[node name="IkonMulai" type="TextureRect" parent="Control/BtnMulai"]
+layout_mode = 0
+offset_left = 55.999996
+offset_top = 141.0
+offset_right = 406.0
+offset_bottom = 491.0
+scale = Vector2(0.22968607, 0.21532343)
+texture = ExtResource("7_cp0ys")
+
+[node name="Label" type="Label" parent="Control/BtnMulai"]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 145.0
+offset_right = 263.0
+offset_bottom = 214.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+text = "Mulai"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnKeluar" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 679.0
+offset_top = 299.0
+offset_right = 1029.0
+offset_bottom = 649.0
+texture_normal = ExtResource("6_cp0ys")
+
+[node name="IkonKeluar" type="TextureRect" parent="Control/BtnKeluar"]
+layout_mode = 0
+offset_left = 67.0
+offset_top = 154.0
+offset_right = 417.0
+offset_bottom = 504.0
+scale = Vector2(0.14650644, 0.14650644)
+texture = ExtResource("9_16hvj")
+
+[node name="Label" type="Label" parent="Control/BtnKeluar"]
+layout_mode = 0
+offset_left = 130.0
+offset_top = 151.99998
+offset_right = 287.0
+offset_bottom = 220.99998
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+text = "Keluar"
+
+[node name="BtnPetunjuk" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 281.0
+offset_top = 301.0
+offset_right = 631.0
+offset_bottom = 651.0
+texture_normal = ExtResource("5_opfnp")
+
+[node name="IkonPetunjuk" type="TextureRect" parent="Control/BtnPetunjuk"]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 143.0
+offset_right = 403.0
+offset_bottom = 493.0
+scale = Vector2(0.21107516, 0.21107516)
+texture = ExtResource("7_trj04")
+
+[node name="Label" type="Label" parent="Control/BtnPetunjuk"]
+layout_mode = 0
+offset_left = 116.0
+offset_top = 150.0
+offset_right = 290.0
+offset_bottom = 205.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 33
+text = "Petunjuk"
+horizontal_alignment = 1
+vertical_alignment = 1
